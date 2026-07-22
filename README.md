@@ -210,7 +210,7 @@ If you believe a skill in this list should be flagged or has a security concern,
 | [Search & Research](#search--research) (345) | [iOS & macOS Development](#ios--macos-development) (29) | [Security & Passwords](#security--passwords) (54) |
 | [Clawdbot Tools](#clawdbot-tools) (37) | [Transportation](#transportation) (111) | [Moltbook](#moltbook) (29) |
 | [CLI Utilities](#cli-utilities) (180) | [Personal Development](#personal-development) (52) | [Gaming](#gaming) (35) |
-| [Health & Fitness](#health--fitness) (87) | | |
+| [Health & Fitness](#health--fitness) (85) | | |
 
 
 
@@ -904,7 +904,9 @@ If you believe a skill in this list should be flagged or has a security concern,
 - [eth24](https://clawskills.sh/skills/patmilkgallon-eth24) - You are running ETH24, a daily digest tool that surfaces the top tweets for a configured topic.
 - [fasting-tracker](https://clawskills.sh/skills/jhillin8-fasting-tracker) - Track intermittent fasting windows, extended fasts.
 
-> **[View all 84 skills in Health & Fitness →](categories/health-and-fitness.md)**
+- [wellnizz](https://clawskills.sh/skills/liveforeverbetter-wellnizz) - Agent-first API for genetics, biomarkers, and wearables. 21 MCP tools for querying biomarkers, wearable data from WHOOP/Oura/Garmin, and genomic analysis.
+
+> **[View all 85 skills in Health & Fitness →](categories/health-and-fitness.md)**
 </details>
 
 <details>
